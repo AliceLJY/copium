@@ -6,7 +6,7 @@ An AI-assisted humor and stress-relief web app disguised as a cyberpunk emergenc
 
 > **Status:** stable · low-frequency maintenance · last verified 2026-10.
 
-**[Try it live →](https://aliceljy.github.io/copium/)** The Shredder ward works right away; the other wards need your own API key.
+**[Try it live →](https://copium.aliceljy.xyz/)** The Shredder ward works right away; the other wards need your own API key.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript&logoColor=white)
@@ -50,7 +50,7 @@ Life is stressful. Your boss is cryptic. AI might take your job. Monday exists. 
 
 ### In the browser (30 seconds)
 
-1. Open **https://aliceljy.github.io/copium/**.
+1. Open **https://copium.aliceljy.xyz/**.
 2. Go straight to the **Shredder** ward. It runs entirely in your browser and needs no key.
 3. For every other ward, click the gear in the top-right corner, pick a preset (DeepSeek, Kimi, MiniMax, SiliconFlow, or OpenRouter), and paste your own API key. The settings panel links to each provider's site, where you can get a key.
 
@@ -63,7 +63,7 @@ git clone https://github.com/AliceLJY/copium.git
 cd copium
 npm install
 npm run dev
-# Open http://localhost:3000/copium
+# Open http://localhost:3000/
 ```
 
 Click the gear in the top-right corner and enter an OpenAI-compatible endpoint that permits direct browser requests, its API key, and a model name. The app has presets for DeepSeek, Kimi, MiniMax, SiliconFlow, and OpenRouter, but provider CORS and model availability can change.

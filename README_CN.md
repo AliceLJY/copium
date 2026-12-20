@@ -6,7 +6,7 @@
 
 > **状态：** 稳定 · 低频维护 · 2026-10 最后核验。
 
-**[在线体验 →](https://aliceljy.github.io/copium/)** 焦虑粉碎机科室打开就能玩；其他科室需要你自己的 API key。
+**[在线体验 →](https://copium.aliceljy.xyz/)** 焦虑粉碎机科室打开就能玩；其他科室需要你自己的 API key。
 
 [English README](./README.md)
 
@@ -50,7 +50,7 @@
 
 ### 浏览器里直接用（30 秒）
 
-1. 打开 **https://aliceljy.github.io/copium/**。
+1. 打开 **https://copium.aliceljy.xyz/**。
 2. 先去 **焦虑粉碎机** 科室，它完全在浏览器里运行，不需要 key。
 3. 其他科室：点右上角齿轮，选一个预设（DeepSeek、Kimi、MiniMax、SiliconFlow 或 OpenRouter），填入你自己的 API key。设置面板底部有各服务商官网的链接，去那里申请 key。
 
@@ -63,7 +63,7 @@ git clone https://github.com/AliceLJY/copium.git
 cd copium
 npm install
 npm run dev
-# 打开 http://localhost:3000/copium
+# 打开 http://localhost:3000/
 ```
 
 打开页面后，点击右上角齿轮，填写一个允许浏览器直连的 OpenAI 兼容接口、API key 和模型名。页面内置 DeepSeek、Kimi、MiniMax、SiliconFlow、OpenRouter 预设，但服务商的 CORS 与模型可用性可能变化。
